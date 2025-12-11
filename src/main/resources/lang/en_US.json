@@ -1,0 +1,11 @@
+{
+    "kdr.death_message": "Player %s died.",
+    "kdr.kill_message": "Player %s killed by %s.",
+    "kdr.command.console_usage_error": "§cYou must be a player to run this command without arguments!",
+    "kdr.command.no_permission_top": "§cYou don't have permission to see top KDR list",
+    "kdr.command.top_message": "§6Top KDR on this server: §7%s (%s)",
+    "kdr.command.no_permission_others": "§cYou don't have permission to see KDR of other players",
+    "kdr.command.stats_kills": "§a%s's kills: %d",
+    "kdr.command.stats_deaths": "§c%s's deaths: %d",
+    "kdr.command.stats_kdr": "§e%s's KDR: %s"
+}

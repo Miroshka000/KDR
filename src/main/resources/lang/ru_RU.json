@@ -1,0 +1,11 @@
+{
+    "kdr.death_message": "Игрок %s умер.",
+    "kdr.kill_message": "Игрок %s был убит %s.",
+    "kdr.command.console_usage_error": "§cВы должны быть игроком, чтобы использовать эту команду без аргументов!",
+    "kdr.command.no_permission_top": "§cУ вас нет прав для просмотра топа KDR",
+    "kdr.command.top_message": "§6Топ KDR на сервере: §7%s (%s)",
+    "kdr.command.no_permission_others": "§cУ вас нет прав для просмотра KDR других игроков",
+    "kdr.command.stats_kills": "§aУбийств %s: %d",
+    "kdr.command.stats_deaths": "§cСмертей %s: %d",
+    "kdr.command.stats_kdr": "§eKDR %s: %s"
+}
