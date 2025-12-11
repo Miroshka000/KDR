@@ -25,6 +25,7 @@ allay {
         entrance = "miroshka.kdr.KDRPlugin"
         apiVersion = ">=0.18.0"
         authors += "Miroshka"
+        dependency("PlaceholderAPI")
     }
 }
 

@@ -1,7 +1,7 @@
 package miroshka.kdr.command;
 
-import miroshka.kdr.language.KDRLanguage;
 import miroshka.kdr.manager.KDRManager;
+import miroshka.kdr.utils.Messages;
 import org.allaymc.api.command.Command;
 import org.allaymc.api.command.CommandResult;
 import org.allaymc.api.command.CommandSender;
@@ -29,7 +29,7 @@ public class KDRCommand extends Command {
         if (sender instanceof EntityPlayer player) {
             sendStats(sender, player.getCommandSenderName());
         } else {
-            sender.sendMessage(KDRLanguage.getInstance().tr("kdr.command.console_usage_error"));
+            sender.sendMessage(Messages.get("kdr.command.console_usage_error"));
         }
         return context.success();
     }
@@ -44,15 +44,15 @@ public class KDRCommand extends Command {
 
         if (arg.equalsIgnoreCase("top")) {
             if (sender.hasPermission("kdr.top") != Tristate.TRUE) {
-                sender.sendMessage(KDRLanguage.getInstance().tr("kdr.command.no_permission_top"));
+                sender.sendMessage(Messages.get("kdr.command.no_permission_top"));
                 return context.success();
             }
-            sender.sendMessage(KDRLanguage.getInstance().tr("kdr.command.top_message", 
+            sender.sendMessage(Messages.get("kdr.command.top_message", 
                 String.format("%.2f", manager.getTopKDRScore()), 
                 manager.getTopKDRPlayer()));
         } else {
             if (sender.hasPermission("kdr.others") != Tristate.TRUE) {
-                sender.sendMessage(KDRLanguage.getInstance().tr("kdr.command.no_permission_others"));
+                sender.sendMessage(Messages.get("kdr.command.no_permission_others"));
                 return context.success();
             }
             sendStats(sender, arg);
@@ -61,8 +61,8 @@ public class KDRCommand extends Command {
     }
 
     private void sendStats(CommandSender sender, String playerName) {
-        sender.sendMessage(KDRLanguage.getInstance().tr("kdr.command.stats_kills", playerName, manager.getKills(playerName)));
-        sender.sendMessage(KDRLanguage.getInstance().tr("kdr.command.stats_deaths", playerName, manager.getDeaths(playerName)));
-        sender.sendMessage(KDRLanguage.getInstance().tr("kdr.command.stats_kdr", playerName, String.format("%.2f", manager.getKDR(playerName))));
+        sender.sendMessage(Messages.get("kdr.command.stats_kills", playerName, manager.getKills(playerName)));
+        sender.sendMessage(Messages.get("kdr.command.stats_deaths", playerName, manager.getDeaths(playerName)));
+        sender.sendMessage(Messages.get("kdr.command.stats_kdr", playerName, String.format("%.2f", manager.getKDR(playerName))));
     }
 }
